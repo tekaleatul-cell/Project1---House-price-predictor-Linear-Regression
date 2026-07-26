@@ -5,6 +5,8 @@ area, number of bedrooms/bathrooms, amenities, and location preferences. It uses
 `Housing.csv` dataset and compares two regression models: **Linear Regression** and
 **Random Forest**.
 
+🔗 **Live app**: [project1---house-price-predictor-linear-regression-j7vmtsm6aih.streamlit.app](https://project1---house-price-predictor-linear-regression-j7vmtsm6aih.streamlit.app/)
+
 ## What it does
 
 1. Loads and cleans the housing dataset (encodes yes/no and furnishing columns as numbers).
